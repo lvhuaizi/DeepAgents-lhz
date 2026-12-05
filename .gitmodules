@@ -1,0 +1,6 @@
+[submodule "langchain"]
+	path = langchain
+	url = https://github.com/langchain-ai/langchain.git
+[submodule "langgraph"]
+	path = langgraph
+	url = https://github.com/langchain-ai/langgraph.git
