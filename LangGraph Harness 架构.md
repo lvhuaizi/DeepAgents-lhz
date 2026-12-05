@@ -83,12 +83,12 @@ LangGraph 是一个**面向有状态、多步骤、长周期执行任务**的 Ag
 
 从 Harness 视角，LangGraph 可拆成六层（逻辑归纳，非官方模块图）：
 
-**Application Layer** — 业务 Agent · RAG · 客服 · 企业工作流
-**Agent Orchestration Layer** — Workflow（`StateGraph`/`Node`/`Edge`）· Agent Loop（Model/Tool/Router）· Multi-Agent（Supervisor/Subgraph/`Send`）· Control Flow（`Command`/`interrupt`/`RetryPolicy`）
-**State & Context Layer** — State · Runtime Context（[`runtime.py:125`](langgraph/libs/langgraph/langgraph/runtime.py#L125)）· Checkpoint · Store
-**Execution Engine Layer** — Pregel（Superstep / 并发调度 / 重试）
-**Execution & Integration Layer** — LLM · Tools · MCP · Retriever · Database · External API
-**Production Infrastructure** — Agent Server（`libs/cli`/`libs/sdk-py`）· PostgreSQL · Redis · LangSmith
+- **Application Layer** — 业务 Agent · RAG · 客服 · 企业工作流
+- **Agent Orchestration Layer** — Workflow（`StateGraph`/`Node`/`Edge`）· Agent Loop（Model/Tool/Router）· Multi-Agent（Supervisor/Subgraph/`Send`）· Control Flow（`Command`/`interrupt`/`RetryPolicy`）
+- **State & Context Layer** — State · Runtime Context（[`runtime.py:125`](langgraph/libs/langgraph/langgraph/runtime.py#L125)）· Checkpoint · Store
+- **Execution Engine Layer** — Pregel（Superstep / 并发调度 / 重试）
+- **Execution & Integration Layer** — LLM · Tools · MCP · Retriever · Database · External API
+- **Production Infrastructure** — Agent Server（`libs/cli`/`libs/sdk-py`）· PostgreSQL · Redis · LangSmith
 
 ## 1.4 核心设计要点总表（源码锚定）
 
